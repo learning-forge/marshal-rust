@@ -4,4 +4,3 @@
 # Rust build artifacts & ad-hoc rustc binaries
 target/
 **/*.rs.bk
-01-introduction-to-rust/mylib/src/listings
