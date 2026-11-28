@@ -1,6 +1,21 @@
 # Programming with Rust
 
-Study notes from the Donis Marshall book [ISBN-13: 978-0-13-7889 65-5]
+Personal study notes, compiler experiments, and exercises following **Donis Marshall, *Programming with Rust* (Pearson Education, 2024)**.
+
+## Reference Material
+
+- **Book:** *Programming with Rust* by Donis Marshall
+- **Publisher / Year:** Pearson Education / Addison-Wesley Professional (2024)
+- **ISBN-13:** `978-0-13-788965-5`
+- **Note:** The book PDF is kept locally for personal study and is intentionally excluded from git tracking via `.gitignore`.
+
+## Study Methodology
+
+Instead of transcribing chapters verbatim, each chapter follows a 3-part active loop (see [`NOTES_TEMPLATE.md`](./NOTES_TEMPLATE.md) and [`01-introduction-to-rust/README.md`](./01-introduction-to-rust/README.md) for an example):
+
+1. **Mental Model (3–5 bullets in my own words):** What problem does this solve, and how does it differ from dynamic languages?
+2. **Break-It Experiments:** Run code in `cargo` and intentionally break rules to read `rustc`'s error messages.
+3. **Friction Log & Recall Prompts:** Record actual compiler errors/misconceptions and 2–3 questions to answer from memory.
 
 ---
 
@@ -8,7 +23,7 @@ Study notes from the Donis Marshall book [ISBN-13: 978-0-13-7889 65-5]
 ## Contents: 
 
 
-### 1. Introduction to Rust
+### [1. Introduction to Rust](/01-introduction-to-rust/README.md)
 
 - Introduction
     * Functional Programming
@@ -25,7 +40,7 @@ Study notes from the Donis Marshall book [ISBN-13: 978-0-13-7889 65-5]
     * A Note About Securit
 - Summary
 
-### 2. Getting Started
+### [2. Getting Started](/02-getting-started/README.md)
     
 - Preliminaries
 - Rust and Windows (Linux)
